@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="my">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI & Machine Learning Basics Workshop - Learn AI fundamentals">
+    <title>AI & Machine Learning Basics | Myanma Youth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">MY</div>
+            </a>
+            <nav class="nav-menu">
+                <a href="index.html#communities" class="nav-pill">Communities</a>
+                <a href="index.html#features" class="nav-pill">Features</a>
+                <a href="index.html#events" class="nav-pill">Events</a>
+                <a href="index.html#about" class="nav-pill">About</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn-icon" id="theme-toggle" aria-label="Toggle theme">
+                    <span class="icon-sun">☀️</span><span class="icon-moon">🌙</span>
+                </button>
+                <a href="profile.html" class="btn-primary">Profile</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-toggle"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- Event Hero -->
+    <section class="event-hero">
+        <div class="event-hero-bg">
+            <div class="hero-gradient blue"></div>
+        </div>
+        <div class="container">
+            <div class="event-hero-content">
+                <a href="index.html#events" class="back-link">← Back to Events</a>
+
+                <div class="event-badge-row">
+                    <span class="event-type-badge workshop">Workshop</span>
+                    <span class="event-status live">Registration Open</span>
+                </div>
+
+                <h1 class="event-title">AI & Machine Learning Basics</h1>
+                <p class="event-subtitle">Learn the fundamentals of Artificial Intelligence and Machine Learning with
+                    hands-on Python exercises</p>
+
+                <div class="event-meta-grid">
+                    <div class="meta-item">
+                        <span class="meta-icon">📅</span>
+                        <div class="meta-info">
+                            <span class="meta-label">Date</span>
+                            <span class="meta-value">February 15, 2026</span>
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-icon">🕐</span>
+                        <div class="meta-info">
+                            <span class="meta-label">Time</span>
+                            <span class="meta-value">2:00 PM - 5:00 PM (GMT+6:30)</span>
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-icon">📍</span>
+                        <div class="meta-info">
+                            <span class="meta-label">Location</span>
+                            <span class="meta-value">Online (Zoom)</span>
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-icon">💰</span>
+                        <div class="meta-info">
+                            <span class="meta-label">Price</span>
+                            <span class="meta-value free">FREE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="event-cta-row">
+                    <button class="btn-register" id="register-btn">
+                        Register Now
+                        <span class="btn-subtitle">45/60 spots filled</span>
+                    </button>
+                    <button class="btn-calendar">Add to Calendar 📅</button>
+                    <button class="btn-share-event">Share 🔗</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Content -->
+    <section class="event-content">
+        <div class="container">
+            <div class="event-layout">
+                <!-- Main Content -->
+                <div class="event-main">
+                    <!-- About Section -->
+                    <div class="event-section">
+                        <h2>About This Event</h2>
+                        <div class="event-description">
+                            <p>Join us for an exciting hands-on workshop where you'll learn the fundamentals of
+                                Artificial Intelligence and Machine Learning! This workshop is perfect for beginners who
+                                want to start their AI journey.</p>
+
+                            <h3>What You'll Learn:</h3>
+                            <ul class="learn-list">
+                                <li>🧠 Introduction to AI and Machine Learning concepts</li>
+                                <li>🐍 Python basics for ML (NumPy, Pandas)</li>
+                                <li>📊 Data preprocessing and visualization</li>
+                                <li>🤖 Building your first ML model</li>
+                                <li>💡 Real-world applications and use cases</li>
+                            </ul>
+
+                            <h3>Requirements:</h3>
+                            <ul class="requirements-list">
+                                <li>✅ Basic programming knowledge (any language)</li>
+                                <li>✅ Laptop with Python 3.x installed</li>
+                                <li>✅ Jupyter Notebook (installation guide provided)</li>
+                                <li>✅ Enthusiasm to learn! 🚀</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Schedule Section -->
+                    <div class="event-section">
+                        <h2>Schedule</h2>
+                        <div class="schedule-timeline">
+                            <div class="schedule-item">
+                                <div class="schedule-time">2:00 PM</div>
+                                <div class="schedule-content">
+                                    <h4>Welcome & Introduction</h4>
+                                    <p>Overview of the workshop and introductions</p>
+                                </div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">2:15 PM</div>
+                                <div class="schedule-content">
+                                    <h4>AI & ML Fundamentals</h4>
+                                    <p>Understanding the basics of artificial intelligence</p>
+                                </div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">2:45 PM</div>
+                                <div class="schedule-content">
+                                    <h4>Python for ML</h4>
+                                    <p>Hands-on session with NumPy and Pandas</p>
+                                </div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">3:30 PM</div>
+                                <div class="schedule-content">
+                                    <h4>Break ☕</h4>
+                                    <p>15-minute networking break</p>
+                                </div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">3:45 PM</div>
+                                <div class="schedule-content">
+                                    <h4>Build Your First Model</h4>
+                                    <p>Hands-on project: Building a prediction model</p>
+                                </div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">4:30 PM</div>
+                                <div class="schedule-content">
+                                    <h4>Q&A Session</h4>
+                                    <p>Open discussion and questions</p>
+                                </div>
+                            </div>
+                            <div class="schedule-item">
+                                <div class="schedule-time">5:00 PM</div>
+                                <div class="schedule-content">
+                                    <h4>Closing & Next Steps</h4>
+                                    <p>Resources and future learning paths</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Speakers Section -->
+                    <div class="event-section">
+                        <h2>Speakers</h2>
+                        <div class="speakers-grid">
+                            <div class="speaker-card">
+                                <div class="speaker-avatar">👨‍🔬</div>
+                                <div class="speaker-info">
+                                    <h4>Dr. Kyaw Zin Htet</h4>
+                                    <p class="speaker-title">AI Research Lead @ TechCorp</p>
+                                    <p class="speaker-bio">PhD in Machine Learning from MIT. 10+ years experience in AI
+                                        research and development.</p>
+                                    <div class="speaker-social">
+                                        <a href="#">🐦 Twitter</a>
+                                        <a href="#">💼 LinkedIn</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="speaker-card">
+                                <div class="speaker-avatar">👩‍💻</div>
+                                <div class="speaker-info">
+                                    <h4>May Thu Aung</h4>
+                                    <p class="speaker-title">Senior Data Scientist @ DataMM</p>
+                                    <p class="speaker-bio">Expert in Python for ML. Previously worked at Google and
+                                        Microsoft.</p>
+                                    <div class="speaker-social">
+                                        <a href="#">🐦 Twitter</a>
+                                        <a href="#">💼 LinkedIn</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Section -->
+                    <div class="event-section">
+                        <h2>Frequently Asked Questions</h2>
+                        <div class="faq-list">
+                            <details class="faq-item">
+                                <summary>Is this workshop suitable for beginners?</summary>
+                                <p>Yes! This workshop is designed for beginners with basic programming knowledge. No
+                                    prior ML experience required.</p>
+                            </details>
+                            <details class="faq-item">
+                                <summary>Will there be a recording?</summary>
+                                <p>Yes, all registered participants will receive a recording within 48 hours after the
+                                    event.</p>
+                            </details>
+                            <details class="faq-item">
+                                <summary>What if I miss the live session?</summary>
+                                <p>You'll still have access to the recording and all workshop materials.</p>
+                            </details>
+                            <details class="faq-item">
+                                <summary>Will I receive a certificate?</summary>
+                                <p>Yes! All participants who complete the workshop will receive a digital certificate.
+                                </p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="event-sidebar">
+                    <div class="sidebar-card sticky">
+                        <h3>Event Details</h3>
+                        <div class="sidebar-details">
+                            <div class="detail-row">
+                                <span class="detail-label">Hosted by</span>
+                                <a href="community.html" class="detail-value host">
+                                    <span>💻</span> Tech Pioneers Myanmar
+                                </a>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Format</span>
+                                <span class="detail-value">Online Workshop</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Duration</span>
+                                <span class="detail-value">3 hours</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Language</span>
+                                <span class="detail-value">Myanmar + English</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Level</span>
+                                <span class="detail-value">Beginner Friendly</span>
+                            </div>
+                        </div>
+
+                        <div class="attendees-preview">
+                            <h4>Attendees (45)</h4>
+                            <div class="attendees-avatars">
+                                <span class="attendee-avatar">👨‍💻</span>
+                                <span class="attendee-avatar">👩‍💻</span>
+                                <span class="attendee-avatar">🧑‍💻</span>
+                                <span class="attendee-avatar">👨‍🔬</span>
+                                <span class="attendee-avatar more">+41</span>
+                            </div>
+                        </div>
+
+                        <button class="btn-register-sidebar">Register Now</button>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Related Events</h3>
+                        <div class="related-events">
+                            <a href="#" class="related-event">
+                                <span class="related-emoji">🌐</span>
+                                <div class="related-info">
+                                    <h5>Web Development 101</h5>
+                                    <p>Feb 22, 2026</p>
+                                </div>
+                            </a>
+                            <a href="#" class="related-event">
+                                <span class="related-emoji">📱</span>
+                                <div class="related-info">
+                                    <h5>Mobile App Development</h5>
+                                    <p>Mar 5, 2026</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Myanma Youth Community. All rights reserved.</p>
+                <p>Made with 💜 for Myanmar Youth</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="pages.js"></script>
+    <script src="app-features.js"></script>
+</body>
+
+</html>

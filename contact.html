@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="my">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Myanma Youth - Get in touch with us for support using our contact form.">
+    <title>Contact Us | Myanma Youth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+    <style>
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 968px) {
+            .contact-layout {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        .contact-info-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            border: 1px solid var(--border-color);
+            transition: var(--transition-base);
+        }
+
+        .contact-info-card:hover {
+            border-color: var(--color-primary);
+            transform: translateX(5px);
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--bg-secondary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: var(--color-primary);
+        }
+
+        .contact-details h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-details p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .contact-form-container {
+            background: var(--bg-card);
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .contact-input,
+        .contact-textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            background: var(--bg-secondary);
+            border: 1px solid transparent;
+            border-radius: 8px;
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+            font-family: inherit;
+            transition: var(--transition-fast);
+        }
+
+        .contact-input:focus,
+        .contact-textarea:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            background: var(--bg-card);
+        }
+
+        .contact-textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">MY</div>
+            </a>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-pill">Home</a>
+                <a href="index.html#communities" class="nav-pill">Communities</a>
+                <a href="index.html#events" class="nav-pill">Events</a>
+                <a href="about.html" class="nav-pill">About</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="search.html" class="btn-icon btn-search" aria-label="Search">
+                    <span>🔍</span>
+                </a>
+                <button class="btn-icon" id="theme-toggle" aria-label="Toggle theme">
+                    <span class="icon-sun">☀️</span><span class="icon-moon">🌙</span>
+                </button>
+                <a href="index.html#join" class="btn-primary">Join Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-toggle"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-nav">
+            <a href="search.html">🔍 Search</a>
+            <a href="index.html">Home</a>
+            <a href="index.html#communities">Communities</a>
+            <a href="index.html#events">Events</a>
+            <a href="about.html">About</a>
+            <a href="index.html#join" class="btn-primary mobile-cta">Join Now</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="community-hero">
+        <div class="hero-gradient orange"></div>
+        <div class="container community-hero-content">
+            <a href="index.html" class="back-link">← Back to Home</a>
+            <h1 class="community-title" style="margin-top: 1rem;">Get in Touch</h1>
+            <p class="event-subtitle">Have questions, feedback, or want to partner with us? We'd love to hear from you.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="event-content">
+        <div class="container">
+            <div class="contact-layout">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2 class="section-title" style="margin-bottom: 2rem;">Contact Information</h2>
+                    <p style="margin-bottom: 2rem; color: var(--text-secondary); line-height: 1.6;">
+                        Feel free to reach out to us through any of the channels below. Our team typically replies
+                        within 24-48 hours.
+                    </p>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h3>Email Us</h3>
+                            <p>hello@myanmayouth.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">💬</div>
+                        <div class="contact-details">
+                            <h3>Join Discord</h3>
+                            <p>discord.gg/myanmayouth</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Yangon, Myanmar (Remote First)</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon">🤝</div>
+                        <div class="contact-details">
+                            <h3>Partnerships</h3>
+                            <p>partners@myanmayouth.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem; font-weight: 700;">Send a Message</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" id="name" class="contact-input" placeholder="John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="contact-input" placeholder="john@example.com"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <select id="subject" class="contact-input" required>
+                                <option value="" disabled selected>Select a topic</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="support">Platform Support</option>
+                                <option value="media">Media & Press</option>
+                                <option value="partnership">Partnership</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" class="contact-textarea" placeholder="How can we help you?"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary" style="width: 100%;">Send Message 🚀</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">MY</div><span>Myanma Youth</span>
+                    </div>
+                    <p class="footer-tagline">Connect, Create, Change.<br>The future is yours.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📺</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Platform</h4><a href="index.html#communities">Communities</a><a
+                        href="index.html#events">Events</a><a href="#">Courses</a><a href="#">Resources</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4><a href="about.html">About Us</a><a href="#">Careers</a><a
+                        href="blog.html">Blog</a><a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4><a href="#">Help Center</a><a href="privacy.html">Privacy Policy</a><a
+                        href="terms.html">Terms</a><a href="#">Guidelines</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Myanma Youth Community. All rights reserved.</p>
+                <p>Made with 💜 for Myanmar Youth</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="pages.js"></script>
+    <script>
+        // Simple form handling
+        document.getElementById('contact-form')?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'Sent! ✅';
+            btn.style.backgroundColor = 'var(--color-green)';
+            btn.style.color = 'black';
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.style.backgroundColor = '';
+                btn.style.color = '';
+                e.target.reset();
+                alert('Thank you for your message! We will get back to you soon.');
+            }, 2000);
+        });
+    </script>
+</body>
+
+</html>

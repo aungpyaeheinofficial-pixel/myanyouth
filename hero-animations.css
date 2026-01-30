@@ -1,0 +1,129 @@
+/* =========================================
+   HERO ANIMATIONS
+   ========================================= */
+
+/* 1. Gradient Animations */
+.hero-bg {
+    background: linear-gradient(-45deg, #f3f4f6, #e5e7eb, #dbeafe, #e0e7ff);
+    background-size: 400% 400%;
+    animation: gradientFlow 15s ease infinite;
+}
+
+[data-theme="dark"] .hero-bg {
+    background: linear-gradient(-45deg, #0f172a, #1e1b4b, #312e81, #111827);
+    background-size: 400% 400%;
+}
+
+@keyframes gradientFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Enhanced Blob Fading/Moving */
+.blob {
+    animation: blobFloat 20s ease-in-out infinite alternate;
+    filter: blur(80px);
+    /* Increase blur for smoother gradients */
+}
+
+/* 2. Text Reveals (Character by Character) */
+.char-reveal {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(20px) rotateX(90deg);
+    animation: textPopUp 0.6s cubic-bezier(0.2, 0, 0.2, 1) forwards;
+    transform-origin: bottom center;
+}
+
+@keyframes textPopUp {
+    to {
+        opacity: 1;
+        transform: translateY(0) rotateX(0);
+    }
+}
+
+.word-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: wordSlideUp 0.8s ease-out forwards;
+}
+
+@keyframes wordSlideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 3. 3D Object Rotations (For Floating Elements) */
+.floating-elements {
+    perspective: 1000px;
+    /* Needed for 3D effect */
+    transform-style: preserve-3d;
+}
+
+.float-item {
+    /* Override existing simple 2D float */
+    animation: float3D 8s ease-in-out infinite;
+    transform-style: preserve-3d;
+}
+
+@keyframes float3D {
+    0% {
+        transform: translate(0, 0) rotateY(0deg) rotateX(0deg);
+    }
+
+    33% {
+        transform: translate(30px, -50px) rotateY(20deg) rotateX(10deg);
+    }
+
+    66% {
+        transform: translate(-20px, 20px) rotateY(-10deg) rotateX(-5deg);
+    }
+
+    100% {
+        transform: translate(0, 0) rotateY(0deg) rotateX(0deg);
+    }
+}
+
+/* Specific Staggers for randomness */
+.float-rocket {
+    animation-duration: 12s;
+    animation-delay: 0s;
+}
+
+.float-star {
+    animation-duration: 9s;
+    animation-delay: -2s;
+}
+
+.float-chat {
+    animation-duration: 14s;
+    animation-delay: -5s;
+}
+
+.float-heart {
+    animation-duration: 11s;
+    animation-delay: -1s;
+}
+
+.float-fire {
+    animation-duration: 10s;
+    animation-delay: -7s;
+}
+
+/* 4. Parallax Container */
+.hero-content {
+    /* Ensure elements can move relative to this container */
+    position: relative;
+    z-index: 2;
+}

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="my">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Introducing Myanma Youth 2.0 - Blog Post">
+    <title>Myanma Youth 2.0 | Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+    <style>
+        .article-hero {
+            position: relative;
+            padding: 120px 0 60px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .article-hero-bg {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(147, 51, 234, 0.1));
+            z-index: -1;
+        }
+
+        .article-meta {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .article-tag {
+            color: var(--color-primary);
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        .article-title {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 2rem;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .article-image {
+            width: 100%;
+            height: 400px;
+            border-radius: var(--radius-lg);
+            background: linear-gradient(135deg, #6366f1, #2e2e2e);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            margin-bottom: 3rem;
+        }
+
+        .article-content {
+            max-width: 720px;
+            margin: 0 auto;
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: var(--text-primary);
+        }
+
+        .article-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        .article-content h2 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            font-weight: 700;
+            margin-top: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .article-content ul {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+        }
+
+        .article-content li {
+            margin-bottom: 0.5rem;
+        }
+
+        .author-box {
+            margin-top: 4rem;
+            padding: 2rem;
+            background: var(--bg-card);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            border: 1px solid var(--border-color, rgba(0, 0, 0, 0.1));
+        }
+
+        .author-avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: var(--bg-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+
+        .author-info h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .author-info p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">MY</div>
+            </a>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-pill">Home</a>
+                <a href="index.html#communities" class="nav-pill">Communities</a>
+                <a href="blog.html" class="nav-pill active">Blog</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn-icon" id="theme-toggle" aria-label="Toggle theme">
+                    <span class="icon-sun">☀️</span><span class="icon-moon">🌙</span>
+                </button>
+                <div class="notification-wrapper">
+                    <button class="btn-icon" id="notification-btn">🔔</button>
+                </div>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-toggle"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <article>
+        <div class="article-hero">
+            <div class="article-hero-bg"></div>
+            <div class="container">
+                <a href="blog.html" class="back-link" style="display: inline-block; margin-bottom: 2rem;">← Back to
+                    Blog</a>
+                <div class="article-meta">
+                    <span class="article-tag">Date: Jan 28, 2026</span>
+                    <span class="article-tag">Category: Platform Update</span>
+                    <span class="article-tag">Read Time: 4 min</span>
+                </div>
+                <h1 class="article-title">Introducing Myanma Youth 2.0: The Future of Community</h1>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="article-image">🚀</div>
+
+            <div class="article-content">
+                <p class="lead" style="font-size: 1.3rem; font-weight: 500; color: var(--text-secondary);">
+                    Today marks a new chapter for our community. We are thrilled to announce the launch of Myanma Youth
+                    2.0, a completely redesigned platform built to help Myanmar youth connect, learn, and grow like
+                    never before.
+                </p>
+
+                <p>
+                    Over the past year, we've listened to your feedback. You asked for better ways to find mentors,
+                    smoother event registration, and more dedicated spaces for niche interests. We took that to heart
+                    and rebuilt everything from the ground up.
+                </p>
+
+                <h2>What's New?</h2>
+                <p>
+                    The new platform isn't just a visual refresh. It's packed with features designed to empower you:
+                </p>
+
+                <ul>
+                    <li><strong>Dedicated Communities:</strong> Join specialized groups like Tech Pioneers, Creative
+                        Artists, and Startup Founders.</li>
+                    <li><strong>Smart Event Filtering:</strong> Find workshops and meetups near you or online with just
+                        a few clicks.</li>
+                    <li><strong>Enhanced Profiles:</strong> Showcase your skills, portfolio, and achievements to
+                        potential collaborators or employers.</li>
+                    <li><strong>Dark Mode:</strong> Because we know you love coding late at night! 🌙</li>
+                </ul>
+
+                <h2>Building for the Future</h2>
+                <p>
+                    This is just the beginning. In the coming months, we will be rolling out even more features,
+                    including a mentorship matching system, a job board for local opportunities, and an integrated
+                    learning management system (LMS) for free courses.
+                </p>
+
+                <p>
+                    Our mission remains the same: to empower the youth of Myanmar to build a better future through
+                    technology, creativity, and collaboration. We believe that by providing the right tools and
+                    community, there is no limit to what you can achieve.
+                </p>
+
+                <h2>Join Us Today</h2>
+                <p>
+                    If you haven't already, create an account and start exploring. Join a community, register for an
+                    event, or simply say hi. We can't wait to see what you'll build.
+                </p>
+
+                <div class="author-box">
+                    <div class="author-avatar">👨‍💻</div>
+                    <div class="author-info">
+                        <h4>Aung Kyaw</h4>
+                        <p>Founder, Myanma Youth Community</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Myanma Youth Community. All rights reserved.</p>
+                <p>Made with 💜 for Myanmar Youth</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="app-features.js"></script>
+</body>
+
+</html>

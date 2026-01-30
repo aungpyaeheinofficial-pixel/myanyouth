@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="my">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="User Settings - Myanma Youth">
+    <title>Settings | Myanma Youth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">MY</div>
+            </a>
+            <nav class="nav-menu">
+                <a href="index.html#communities" class="nav-pill">Communities</a>
+                <a href="index.html#features" class="nav-pill">Features</a>
+                <a href="index.html#events" class="nav-pill">Events</a>
+                <a href="index.html#about" class="nav-pill">About</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn-icon" id="theme-toggle" aria-label="Toggle theme">
+                    <span class="icon-sun">☀️</span><span class="icon-moon">🌙</span>
+                </button>
+                <div class="notification-wrapper">
+                    <button class="btn-icon" id="notification-btn" aria-label="Notifications">
+                        <span class="icon-bell">🔔</span>
+                        <span class="notification-badge" id="notification-badge">3</span>
+                    </button>
+                    <!-- Notification Dropdown -->
+                    <div class="notification-dropdown" id="notification-dropdown">
+                        <div class="notification-header">
+                            <h3>Notifications</h3>
+                            <button class="mark-read-btn" id="mark-read-btn">Mark all as read</button>
+                        </div>
+                        <div class="notification-list" id="notification-list">
+                            <!-- Items will be injected by JS -->
+                        </div>
+                    </div>
+                </div>
+                <a href="profile.html" class="btn-primary">Profile</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-toggle"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- Settings Content -->
+    <section class="settings-section" style="padding-top: 120px; padding-bottom: 80px;">
+        <div class="container">
+            <div class="settings-layout" style="display: grid; grid-template-columns: 250px 1fr; gap: 40px;">
+                <!-- Sidebar -->
+                <aside class="settings-sidebar">
+                    <div class="sidebar-card">
+                        <h3 style="margin-bottom: 20px;">Settings</h3>
+                        <nav class="settings-nav">
+                            <button class="settings-nav-item active" data-section="profile">Profile</button>
+                            <button class="settings-nav-item" data-section="account">Account</button>
+                            <button class="settings-nav-item" data-section="notifications">Notifications</button>
+                            <button class="settings-nav-item" data-section="security">Security</button>
+                        </nav>
+                    </div>
+                </aside>
+
+                <!-- Main Content -->
+                <div class="settings-main">
+                    <!-- Profile Settings -->
+                    <div class="settings-panel active" id="profile-settings">
+                        <h2 class="section-title" style="text-align: left; margin-bottom: 30px;">Edit Profile</h2>
+                        <form id="profile-form" class="settings-form">
+                            <div class="form-group">
+                                <label for="full-name">Full Name</label>
+                                <input type="text" id="full-name" value="Aung Kyaw">
+                            </div>
+                            <div class="form-group">
+                                <label for="headline">Headline</label>
+                                <input type="text" id="headline" value="Software Engineer | Tech Enthusiast">
+                            </div>
+                            <div class="form-group">
+                                <label for="bio">Bio</label>
+                                <textarea id="bio" rows="4">Software Engineer | Tech Enthusiast | Building cool stuff 🚀
+Google Developer Expert | Open Source Contributor</textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="location">Location</label>
+                                <input type="text" id="location" value="Yangon, Myanmar">
+                            </div>
+                            <div class="form-group">
+                                <label for="website">Website</label>
+                                <input type="url" id="website" value="https://github.com/aungkyaw">
+                            </div>
+                            <div class="form-actions" style="margin-top: 30px;">
+                                <button type="submit" class="btn-primary">Save Changes</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Account Settings -->
+                    <div class="settings-panel" id="account-settings" style="display: none;">
+                        <h2 class="section-title" style="text-align: left; margin-bottom: 30px;">Account Settings</h2>
+                        <form id="account-form" class="settings-form">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" value="aungkyaw@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="username">Username</label>
+                                <input type="text" id="username" value="@aungkyaw">
+                            </div>
+                            <div class="form-actions" style="margin-top: 30px;">
+                                <button type="submit" class="btn-primary">Update Account</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Notification Settings -->
+                    <div class="settings-panel" id="notifications-settings" style="display: none;">
+                        <h2 class="section-title" style="text-align: left; margin-bottom: 30px;">Notification
+                            Preferences</h2>
+                        <div class="toggle-group">
+                            <div class="toggle-item"
+                                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                                <div>
+                                    <h4>Email Notifications</h4>
+                                    <p class="text-muted">Receive emails about new events and updates</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            <div class="toggle-item"
+                                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                                <div>
+                                    <h4>Browser Notifications</h4>
+                                    <p class="text-muted">Get push notifications while using the app</p>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Myanma Youth Community. All rights reserved.</p>
+                <p>Made with 💜 for Myanmar Youth</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="pages.js"></script>
+    <script src="app-features.js"></script>
+</body>
+
+</html>

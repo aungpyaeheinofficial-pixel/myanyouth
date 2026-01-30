@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="my">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tech Pioneers Myanmar - Innovate & build the future with code">
+    <title>Tech Pioneers Myanmar | Myanma Youth</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">MY</div>
+            </a>
+            <nav class="nav-menu">
+                <a href="index.html#communities" class="nav-pill">Communities</a>
+                <a href="index.html#features" class="nav-pill">Features</a>
+                <a href="index.html#events" class="nav-pill">Events</a>
+                <a href="index.html#about" class="nav-pill">About</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn-icon" id="theme-toggle" aria-label="Toggle theme">
+                    <span class="icon-sun">☀️</span><span class="icon-moon">🌙</span>
+                </button>
+                <a href="profile.html" class="btn-primary">Profile</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-toggle"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- Community Hero -->
+    <section class="community-hero">
+        <div class="community-hero-bg">
+            <div class="hero-gradient purple"></div>
+        </div>
+        <div class="container">
+            <div class="community-hero-content">
+                <a href="index.html#communities" class="back-link">← Back to Communities</a>
+                <div class="community-header">
+                    <div class="community-avatar">💻</div>
+                    <div class="community-info">
+                        <span class="community-badge">Tech & Development</span>
+                        <h1 class="community-title">Tech Pioneers Myanmar</h1>
+                        <p class="community-tagline">Innovate & build the future with code</p>
+                    </div>
+                </div>
+                <div class="community-stats-bar">
+                    <div class="stat-badge"><span class="stat-value">1,247</span> Members</div>
+                    <div class="stat-badge"><span class="stat-value">89</span> Posts</div>
+                    <div class="stat-badge"><span class="stat-value">12</span> Events</div>
+                    <div class="stat-badge">🟢 Active</div>
+                </div>
+                <div class="community-actions">
+                    <button class="btn-join-community">Join Community</button>
+                    <button class="btn-share">Share 🔗</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Content -->
+    <section class="community-content">
+        <div class="container">
+            <div class="community-layout">
+                <!-- Main Content -->
+                <div class="community-main">
+                    <!-- Tabs -->
+                    <div class="community-tabs">
+                        <button class="tab-btn active" data-tab="feed">Feed</button>
+                        <button class="tab-btn" data-tab="events">Events</button>
+                        <button class="tab-btn" data-tab="members">Members</button>
+                        <button class="tab-btn" data-tab="resources">Resources</button>
+                    </div>
+
+                    <!-- Feed Tab -->
+                    <div class="tab-content active" id="feed">
+                        <!-- Create Post -->
+                        <div class="create-post-card">
+                            <div class="post-avatar">👤</div>
+                            <input type="text" placeholder="Share something with the community..." class="post-input">
+                            <button class="btn-post">Post</button>
+                        </div>
+
+                        <!-- Posts -->
+                        <div class="posts-list">
+                            <article class="post-card">
+                                <div class="post-header">
+                                    <div class="post-author">
+                                        <div class="author-avatar">👨‍💻</div>
+                                        <div class="author-info">
+                                            <h4>Aung Kyaw</h4>
+                                            <span class="post-time">2 hours ago</span>
+                                        </div>
+                                    </div>
+                                    <span class="post-badge">Announcement</span>
+                                </div>
+                                <div class="post-body">
+                                    <h3>🚀 Next Week's Workshop: Building AI Apps with Python</h3>
+                                    <p>Hey everyone! We're excited to announce our upcoming workshop on building AI
+                                        applications. We'll cover: Machine Learning basics, Python libraries, hands-on
+                                        project, and Q&A session. Don't miss it!</p>
+                                </div>
+                                <div class="post-footer">
+                                    <button class="post-action">❤️ 45</button>
+                                    <button class="post-action">💬 12 Comments</button>
+                                    <button class="post-action">🔗 Share</button>
+                                </div>
+                            </article>
+
+                            <article class="post-card">
+                                <div class="post-header">
+                                    <div class="post-author">
+                                        <div class="author-avatar">👩‍💻</div>
+                                        <div class="author-info">
+                                            <h4>Su Su Win</h4>
+                                            <span class="post-time">5 hours ago</span>
+                                        </div>
+                                    </div>
+                                    <span class="post-badge question">Question</span>
+                                </div>
+                                <div class="post-body">
+                                    <h3>Best resources for learning React in 2026?</h3>
+                                    <p>I'm transitioning from vanilla JavaScript to React. What are the best free
+                                        resources you'd recommend for beginners? I prefer project-based learning. Thanks
+                                        in advance! 🙏</p>
+                                </div>
+                                <div class="post-footer">
+                                    <button class="post-action">❤️ 23</button>
+                                    <button class="post-action">💬 8 Comments</button>
+                                    <button class="post-action">🔗 Share</button>
+                                </div>
+                            </article>
+
+                            <article class="post-card">
+                                <div class="post-header">
+                                    <div class="post-author">
+                                        <div class="author-avatar">🧑‍💻</div>
+                                        <div class="author-info">
+                                            <h4>Min Thura</h4>
+                                            <span class="post-time">1 day ago</span>
+                                        </div>
+                                    </div>
+                                    <span class="post-badge success">Success Story</span>
+                                </div>
+                                <div class="post-body">
+                                    <h3>🎉 Just landed my first remote job!</h3>
+                                    <p>Thanks to this amazing community! I've been a member for 6 months, and the
+                                        mentorship and resources here helped me land my first remote developer job at a
+                                        European startup. Forever grateful! 💜</p>
+                                </div>
+                                <div class="post-footer">
+                                    <button class="post-action">❤️ 156</button>
+                                    <button class="post-action">💬 34 Comments</button>
+                                    <button class="post-action">🔗 Share</button>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Events Tab -->
+                    <div class="tab-content" id="events">
+                        <div class="events-list">
+                            <a href="event.html" class="event-card-full">
+                                <div class="event-image">
+                                    <span class="event-emoji">🤖</span>
+                                </div>
+                                <div class="event-details">
+                                    <span class="event-type">Workshop</span>
+                                    <h3>AI & Machine Learning Basics</h3>
+                                    <p class="event-meta">📅 Feb 15, 2026 • 🕐 2:00 PM - 5:00 PM • 📍 Online</p>
+                                    <p class="event-desc">Learn the fundamentals of AI and ML with hands-on Python
+                                        exercises.</p>
+                                    <div class="event-attendees">
+                                        <span>👥 45 attending</span>
+                                        <span class="spots-left">15 spots left</span>
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="event.html" class="event-card-full">
+                                <div class="event-image">
+                                    <span class="event-emoji">💻</span>
+                                </div>
+                                <div class="event-details">
+                                    <span class="event-type">Hackathon</span>
+                                    <h3>Build Myanmar Hackathon 2026</h3>
+                                    <p class="event-meta">📅 Mar 1-2, 2026 • 🕐 48 Hours • 📍 Hybrid</p>
+                                    <p class="event-desc">Build solutions for Myanmar's challenges and win prizes!</p>
+                                    <div class="event-attendees">
+                                        <span>👥 120 registered</span>
+                                        <span class="spots-left">Team registration open</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Members Tab -->
+                    <div class="tab-content" id="members">
+                        <div class="members-grid">
+                            <div class="member-card">
+                                <div class="member-avatar">👨‍💻</div>
+                                <h4>Aung Kyaw</h4>
+                                <p>Software Engineer @ Google</p>
+                                <span class="member-role admin">Admin</span>
+                            </div>
+                            <div class="member-card">
+                                <div class="member-avatar">👩‍💻</div>
+                                <h4>Su Su Win</h4>
+                                <p>Freelance Designer</p>
+                                <span class="member-role moderator">Moderator</span>
+                            </div>
+                            <div class="member-card">
+                                <div class="member-avatar">🧑‍💻</div>
+                                <h4>Min Thura</h4>
+                                <p>Founder & CEO</p>
+                                <span class="member-role member">Member</span>
+                            </div>
+                            <div class="member-card">
+                                <div class="member-avatar">👩‍🎨</div>
+                                <h4>Thiri Zaw</h4>
+                                <p>UI/UX Designer</p>
+                                <span class="member-role member">Member</span>
+                            </div>
+                            <div class="member-card">
+                                <div class="member-avatar">👨‍🔬</div>
+                                <h4>Kyaw Zin</h4>
+                                <p>Data Scientist</p>
+                                <span class="member-role member">Member</span>
+                            </div>
+                            <div class="member-card">
+                                <div class="member-avatar">👩‍💼</div>
+                                <h4>May Thu</h4>
+                                <p>Product Manager</p>
+                                <span class="member-role member">Member</span>
+                            </div>
+                        </div>
+                        <div class="load-more">
+                            <button class="btn-load-more">Load More Members</button>
+                        </div>
+                    </div>
+
+                    <!-- Resources Tab -->
+                    <div class="tab-content" id="resources">
+                        <div class="resources-list">
+                            <div class="resource-card">
+                                <div class="resource-icon">📚</div>
+                                <div class="resource-info">
+                                    <h4>Getting Started with Python</h4>
+                                    <p>Complete guide for beginners</p>
+                                </div>
+                                <a href="#" class="btn-download">Download PDF</a>
+                            </div>
+                            <div class="resource-card">
+                                <div class="resource-icon">🎥</div>
+                                <div class="resource-info">
+                                    <h4>Web Development Bootcamp</h4>
+                                    <p>12-hour video course</p>
+                                </div>
+                                <a href="#" class="btn-download">Watch</a>
+                            </div>
+                            <div class="resource-card">
+                                <div class="resource-icon">🔗</div>
+                                <div class="resource-info">
+                                    <h4>Useful Links Collection</h4>
+                                    <p>Curated resources for developers</p>
+                                </div>
+                                <a href="#" class="btn-download">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="community-sidebar">
+                    <div class="sidebar-card">
+                        <h3>About</h3>
+                        <p>Tech Pioneers Myanmar is a community for developers, designers, and tech enthusiasts. We
+                            share knowledge, collaborate on projects, and help each other grow.</p>
+                        <div class="sidebar-tags">
+                            <span class="tag">Coding</span>
+                            <span class="tag">AI</span>
+                            <span class="tag">Startup</span>
+                            <span class="tag">Web Dev</span>
+                            <span class="tag">Mobile</span>
+                        </div>
+                    </div>
+                    <div class="sidebar-card">
+                        <h3>Community Rules</h3>
+                        <ul class="rules-list">
+                            <li>✅ Be respectful and helpful</li>
+                            <li>✅ Share knowledge freely</li>
+                            <li>✅ No spam or self-promotion</li>
+                            <li>✅ Keep discussions on topic</li>
+                            <li>✅ Report inappropriate content</li>
+                        </ul>
+                    </div>
+                    <div class="sidebar-card">
+                        <h3>Admins</h3>
+                        <div class="admin-list">
+                            <div class="admin-item">
+                                <span class="admin-avatar">👨‍💻</span>
+                                <span>Aung Kyaw</span>
+                            </div>
+                            <div class="admin-item">
+                                <span class="admin-avatar">👩‍💻</span>
+                                <span>Su Su Win</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Myanma Youth Community. All rights reserved.</p>
+                <p>Made with 💜 for Myanmar Youth</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="pages.js"></script>
+    <script src="app-features.js"></script>
+</body>
+
+</html>

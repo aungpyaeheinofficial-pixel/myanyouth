@@ -1,0 +1,306 @@
+/* =========================================
+   1. HERO ANIMATIONS
+   ========================================= */
+
+/* 3D Logo Float */
+@keyframes float3D {
+    0% {
+        transform: translateY(0) rotateX(0) rotateY(0);
+    }
+
+    25% {
+        transform: translateY(-10px) rotateX(5deg) rotateY(5deg);
+    }
+
+    50% {
+        transform: translateY(0) rotateX(0) rotateY(0);
+    }
+
+    75% {
+        transform: translateY(-10px) rotateX(-5deg) rotateY(-5deg);
+    }
+
+    100% {
+        transform: translateY(0) rotateX(0) rotateY(0);
+    }
+}
+
+.logo-icon {
+    animation: float3D 6s ease-in-out infinite;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    /* Enhance depth */
+}
+
+/* Background Video Wrapper */
+.hero-video-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.3;
+    /* Subtle blend */
+    mix-blend-mode: overlay;
+    pointer-events: none;
+}
+
+/* Fade-in stagger */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* CTA Pulse & Depth */
+@keyframes pulseGlow {
+    0% {
+        box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 15px rgba(79, 70, 229, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(79, 70, 229, 0);
+    }
+}
+
+.btn-primary:hover,
+.btn-hero-primary:hover {
+    animation: pulseGlow 1.5s infinite;
+    transform: translateY(-2px) scale(1.02);
+}
+
+/* =========================================
+   2. SCROLL ANIMATIONS
+   ========================================= */
+
+/* Reveal on Scroll */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Parallax Layer classes (Logic in JS) */
+.parallax-layer {
+    will-change: transform;
+}
+
+/* Phone Mockup Animations (CSS Only Device) */
+.phone-mockup-container {
+    perspective: 1000px;
+    margin: 4rem auto;
+    width: 280px;
+    height: 560px;
+}
+
+.phone-mockup {
+    width: 100%;
+    height: 100%;
+    background: #111;
+    border-radius: 40px;
+    border: 10px solid #333;
+    position: relative;
+    overflow: hidden;
+    transform: rotateY(-15deg) rotateX(10deg);
+    transition: transform 0.5s ease;
+    box-shadow: 20px 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.phone-screen {
+    width: 100%;
+    height: 100%;
+    background: var(--bg-card);
+    overflow: hidden;
+    position: relative;
+}
+
+.phone-mockup:hover {
+    transform: rotateY(0) rotateX(0) scale(1.05);
+}
+
+/* Screen Content Animation */
+.screen-content {
+    animation: scrollScreen 10s linear infinite alternate;
+}
+
+@keyframes scrollScreen {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(-30%);
+    }
+}
+
+/* =========================================
+   3. MARQUEE ANIMATIONS
+   ========================================= */
+
+/* Ensure seamless loop - Assuming duplicated content in HTML */
+.marquee-track {
+    display: flex;
+    gap: 0;
+    /* JS handles gap via padding or duplicated items */
+    width: fit-content;
+    animation: marqueeScroll 20s linear infinite;
+}
+
+@keyframes marqueeScroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+
+    /* Moves halfway, where duplicate starts */
+}
+
+/* Interactive Hover for Marquee Items */
+.marquee-item {
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: default;
+}
+
+.marquee-item:hover {
+    transform: scale(1.1) skew(-5deg);
+    filter: brightness(1.2);
+    z-index: 10;
+}
+
+/* =========================================
+   4. INTERACTIVE HOVER STATES
+   ========================================= */
+
+/* Card Lift & Shine */
+.feature-card,
+.community-card,
+.event-card,
+.blog-card {
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+        box-shadow 0.4s ease,
+        border-color 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-card:hover,
+.community-card:hover,
+.event-card:hover,
+.blog-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.2);
+    z-index: 2;
+}
+
+/* Gradient Shift Backgrounds */
+.animated-gradient-bg {
+    background: linear-gradient(270deg, #ff7e5f, #feb47b, #86a8e7, #91eae4);
+    background-size: 800% 800%;
+    animation: gradientShift 10s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%
+    }
+
+    50% {
+        background-position: 100% 50%
+    }
+
+    100% {
+        background-position: 0% 50%
+    }
+}
+
+/* Custom Cursor (Hidden by default, enabled via JS on large screens) */
+.custom-cursor {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--color-primary);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transition: transform 0.1s ease, width 0.2s, height 0.2s, background-color 0.2s;
+    transform: translate(-50%, -50%);
+    display: none;
+    /* JS will toggle */
+}
+
+.custom-cursor.active {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(99, 102, 241, 0.1);
+    border-color: transparent;
+}
+
+/* =========================================
+   5. MICRO-INTERACTIONS
+   ========================================= */
+
+/* Ripple Effect */
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    transform: scale(0);
+    animation: rippleAnim 0.6s linear;
+    pointer-events: none;
+}
+
+@keyframes rippleAnim {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* Success Checkmark Animation */
+.checkmark-circle {
+    stroke-dasharray: 166;
+    stroke-dashoffset: 166;
+    stroke-width: 2;
+    stroke-miterlimit: 10;
+    stroke: #7ac142;
+    fill: none;
+    animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.checkmark {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: block;
+    stroke-width: 2;
+    stroke: #fff;
+    stroke-miterlimit: 10;
+    box-shadow: inset 0px 0px 0px #7ac142;
+    animation: fill .4s ease-in-out .4s forwards, scale .3s ease-in-out .9s both;
+}
+
+@keyframes stroke {
+    100% {
+        stroke-dashoffset: 0;
+    }
+}
